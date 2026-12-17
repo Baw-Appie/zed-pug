@@ -1,8 +1,7 @@
 name = "Pug"
 grammar = "pug"
 path_suffixes = ["pug", "jade"]
-line_comments = ["//"]
-block_comment = ["/*", "*/"]
+line_comments = ["//- ", "// "]
 autoclose_before = ")}]"
 brackets = [
     { start = "{", end = "}", close = true, newline = true },
